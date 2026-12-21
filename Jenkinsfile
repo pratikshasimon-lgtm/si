@@ -1,4 +1,3 @@
-
 pipeline {
     agent any
 
@@ -11,7 +10,7 @@ pipeline {
 
         stage('Build') {
             steps {
-                bat 'python first.py'
+                bat '"C:\Users\aks\AppData\Local\Programs\Python\Python314\python.exe" first.py'
             }
         }
 
